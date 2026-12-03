@@ -1,0 +1,812 @@
+[
+  {
+    "title": "Non-Sequitr",
+    "artist": "Texture",
+    "album": "Synaesthesia",
+    "genre": "Lo-fi",
+    "moods": [
+      "chill",
+      "late-night",
+      "focus"
+    ],
+    "durationMs": 250510,
+    "audioUrl": "https://archive.org/download/Synaesthesia-7900/Texture_-_01_-_Non-Sequitr.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-SA (http://creativecommons.org/licenses/by-nc-sa/2.5/scotland/)",
+    "attribution": "Texture — \"Non-Sequitr\" via Free Music Archive (CC BY-NC-SA)",
+    "isActive": true
+  },
+  {
+    "title": "Silver Age (ft. Kid Ritalin)",
+    "artist": "Texture",
+    "album": "Synaesthesia",
+    "genre": "Lo-fi",
+    "moods": [
+      "chill",
+      "late-night",
+      "focus"
+    ],
+    "durationMs": 289600,
+    "audioUrl": "https://archive.org/download/Synaesthesia-7900/Texture_-_02_-_Silver_Age_ft_Kid_Ritalin.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-SA (http://creativecommons.org/licenses/by-nc-sa/2.5/scotland/)",
+    "attribution": "Texture — \"Silver Age (ft. Kid Ritalin)\" via Free Music Archive (CC BY-NC-SA)",
+    "isActive": true
+  },
+  {
+    "title": "Echo Boomers (Generation Why)",
+    "artist": "Texture",
+    "album": "Synaesthesia",
+    "genre": "Lo-fi",
+    "moods": [
+      "chill",
+      "late-night",
+      "focus"
+    ],
+    "durationMs": 237640,
+    "audioUrl": "https://archive.org/download/Synaesthesia-7900/Texture_-_03_-_Echo_Boomers_Generation_Why.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-SA (http://creativecommons.org/licenses/by-nc-sa/2.5/scotland/)",
+    "attribution": "Texture — \"Echo Boomers (Generation Why)\" via Free Music Archive (CC BY-NC-SA)",
+    "isActive": true
+  },
+  {
+    "title": "The Dawn View",
+    "artist": "Texture",
+    "album": "Synaesthesia",
+    "genre": "Lo-fi",
+    "moods": [
+      "chill",
+      "late-night",
+      "focus"
+    ],
+    "durationMs": 328930,
+    "audioUrl": "https://archive.org/download/Synaesthesia-7900/Texture_-_04_-_The_Dawn_View.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-SA (http://creativecommons.org/licenses/by-nc-sa/2.5/scotland/)",
+    "attribution": "Texture — \"The Dawn View\" via Free Music Archive (CC BY-NC-SA)",
+    "isActive": true
+  },
+  {
+    "title": "Out of the Grey",
+    "artist": "Hot & Cold",
+    "album": "Border Area",
+    "genre": "Lo-fi",
+    "moods": [
+      "chill",
+      "late-night",
+      "focus"
+    ],
+    "durationMs": 161560,
+    "audioUrl": "https://archive.org/download/Border_Area-11914/Hot__Cold_-_01_-_Out_of_the_Grey.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/)",
+    "attribution": "Hot & Cold — \"Out of the Grey\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "Over",
+    "artist": "Breez Evahflowin",
+    "album": "Breez Deez Treez",
+    "genre": "Lo-fi",
+    "moods": [
+      "chill",
+      "late-night",
+      "focus"
+    ],
+    "durationMs": 251710,
+    "audioUrl": "https://archive.org/download/Breez_Deez_Treez-3237/Breez_Evahflowin_-_01_-_Over.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/us/)",
+    "attribution": "Breez Evahflowin — \"Over\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "Define Grit",
+    "artist": "Tardiss",
+    "album": "Blue",
+    "genre": "Lo-fi",
+    "moods": [
+      "chill",
+      "late-night",
+      "focus"
+    ],
+    "durationMs": 339440,
+    "audioUrl": "https://archive.org/download/Blue_1590-14614/Tardiss_-_02_-_Define_Grit.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-SA (http://creativecommons.org/licenses/by-nc-sa/3.0/us/)",
+    "attribution": "Tardiss — \"Define Grit\" via Free Music Archive (CC BY-NC-SA)",
+    "isActive": true
+  },
+  {
+    "title": "The Intermission",
+    "artist": "Tardiss",
+    "album": "Blue",
+    "genre": "Lo-fi",
+    "moods": [
+      "chill",
+      "late-night",
+      "focus"
+    ],
+    "durationMs": 207410,
+    "audioUrl": "https://archive.org/download/Blue_1590-14614/Tardiss_-_03_-_The_Intermission.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-SA (http://creativecommons.org/licenses/by-nc-sa/3.0/us/)",
+    "attribution": "Tardiss — \"The Intermission\" via Free Music Archive (CC BY-NC-SA)",
+    "isActive": true
+  },
+  {
+    "title": "Intro",
+    "artist": "Fiendish Fib",
+    "album": "Telecom Classic",
+    "genre": "Lo-fi",
+    "moods": [
+      "chill",
+      "late-night",
+      "focus"
+    ],
+    "durationMs": 61400,
+    "audioUrl": "https://archive.org/download/Telecom_Classic-8151/Fiendish_Fib_-_01_-_Intro.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/)",
+    "attribution": "Fiendish Fib — \"Intro\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "Believe In Me (Reprise)",
+    "artist": "netBloc Artists,Shorthand Phonetics",
+    "album": "netBloc Vol. 32: Make Way For What Lies Ahead",
+    "genre": "Electronic",
+    "moods": [
+      "energetic",
+      "groove",
+      "party"
+    ],
+    "durationMs": 248110,
+    "audioUrl": "https://archive.org/download/netBloc_Vol_32_Make_Way_For_What_Lies_Ahead-8973/13adluck__uh-oh_-_01_-_Believe_In_Me_Reprise.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1571330735066-03aaa9429d89?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/)",
+    "attribution": "netBloc Artists,Shorthand Phonetics — \"Believe In Me (Reprise)\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "Electricity Part 2",
+    "artist": "netBloc Artists,Shorthand Phonetics",
+    "album": "netBloc Vol. 32: Make Way For What Lies Ahead",
+    "genre": "Electronic",
+    "moods": [
+      "energetic",
+      "groove",
+      "party"
+    ],
+    "durationMs": 131810,
+    "audioUrl": "https://archive.org/download/netBloc_Vol_32_Make_Way_For_What_Lies_Ahead-8973/AEED_-_03_-_Electricity_Part_2.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/)",
+    "attribution": "netBloc Artists,Shorthand Phonetics — \"Electricity Part 2\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "Insipid",
+    "artist": "netBloc Artists,Shorthand Phonetics",
+    "album": "netBloc Vol. 32: Make Way For What Lies Ahead",
+    "genre": "Electronic",
+    "moods": [
+      "energetic",
+      "groove",
+      "party"
+    ],
+    "durationMs": 313120,
+    "audioUrl": "https://archive.org/download/netBloc_Vol_32_Make_Way_For_What_Lies_Ahead-8973/AXMusique_-_12_-_Insipid.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/)",
+    "attribution": "netBloc Artists,Shorthand Phonetics — \"Insipid\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "So Old Again",
+    "artist": "netBloc Artists,Shorthand Phonetics",
+    "album": "netBloc Vol. 32: Make Way For What Lies Ahead",
+    "genre": "Electronic",
+    "moods": [
+      "energetic",
+      "groove",
+      "party"
+    ],
+    "durationMs": 237030,
+    "audioUrl": "https://archive.org/download/netBloc_Vol_32_Make_Way_For_What_Lies_Ahead-8973/Big_Blood_-_06_-_So_Old_Again.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1571330735066-03aaa9429d89?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/)",
+    "attribution": "netBloc Artists,Shorthand Phonetics — \"So Old Again\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "Come Look For Me",
+    "artist": "netBloc Artists,Shorthand Phonetics",
+    "album": "netBloc Vol. 32: Make Way For What Lies Ahead",
+    "genre": "Electronic",
+    "moods": [
+      "energetic",
+      "groove",
+      "party"
+    ],
+    "durationMs": 191050,
+    "audioUrl": "https://archive.org/download/netBloc_Vol_32_Make_Way_For_What_Lies_Ahead-8973/Cavanaugh_-_08_-_Come_Look_For_Me.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/)",
+    "attribution": "netBloc Artists,Shorthand Phonetics — \"Come Look For Me\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "A Purpose to My Sins",
+    "artist": "netBloc Artists,Shorthand Phonetics",
+    "album": "netBloc Vol. 32: Make Way For What Lies Ahead",
+    "genre": "Electronic",
+    "moods": [
+      "energetic",
+      "groove",
+      "party"
+    ],
+    "durationMs": 293510,
+    "audioUrl": "https://archive.org/download/netBloc_Vol_32_Make_Way_For_What_Lies_Ahead-8973/Danish_Daycare_-_10_-_A_Purpose_to_My_Sins.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/)",
+    "attribution": "netBloc Artists,Shorthand Phonetics — \"A Purpose to My Sins\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "Burn The World",
+    "artist": "netBloc Artists,Shorthand Phonetics",
+    "album": "netBloc Vol. 32: Make Way For What Lies Ahead",
+    "genre": "Electronic",
+    "moods": [
+      "energetic",
+      "groove",
+      "party"
+    ],
+    "durationMs": 153050,
+    "audioUrl": "https://archive.org/download/netBloc_Vol_32_Make_Way_For_What_Lies_Ahead-8973/Grand_Mal_-_07_-_Burn_The_World.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1571330735066-03aaa9429d89?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/)",
+    "attribution": "netBloc Artists,Shorthand Phonetics — \"Burn The World\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "Every Single Word You've Ever Said (Featuring Mark Ingraham)",
+    "artist": "netBloc Artists,Shorthand Phonetics",
+    "album": "netBloc Vol. 32: Make Way For What Lies Ahead",
+    "genre": "Electronic",
+    "moods": [
+      "energetic",
+      "groove",
+      "party"
+    ],
+    "durationMs": 308060,
+    "audioUrl": "https://archive.org/download/netBloc_Vol_32_Make_Way_For_What_Lies_Ahead-8973/Just_Plain_Ant_-_02_-_Every_Single_Word_Youve_Ever_Said_Featuring_Mark_Ingraham.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/)",
+    "attribution": "netBloc Artists,Shorthand Phonetics — \"Every Single Word You've Ever Said (Featuring Mark Ingraham)\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "Hands In",
+    "artist": "netBloc Artists,Shorthand Phonetics",
+    "album": "netBloc Vol. 32: Make Way For What Lies Ahead",
+    "genre": "Electronic",
+    "moods": [
+      "energetic",
+      "groove",
+      "party"
+    ],
+    "durationMs": 152680,
+    "audioUrl": "https://archive.org/download/netBloc_Vol_32_Make_Way_For_What_Lies_Ahead-8973/KASHKA_-_05_-_Hands_In.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/)",
+    "attribution": "netBloc Artists,Shorthand Phonetics — \"Hands In\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "The Butcher's Block",
+    "artist": "Harris Newman",
+    "album": "Accidents With Nature and Each Other",
+    "genre": "Ambient",
+    "moods": [
+      "calm",
+      "dreamy",
+      "focus"
+    ],
+    "durationMs": 309330,
+    "audioUrl": "https://archive.org/download/Accidents_With_Nature_and_Each_Other-4466/Harris_Newman_-_01_-_The_Butchers_Block.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1507838153414-b4b713384a76?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/us/)",
+    "attribution": "Harris Newman — \"The Butcher's Block\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "1",
+    "artist": "V.",
+    "album": "Stye",
+    "genre": "Ambient",
+    "moods": [
+      "calm",
+      "dreamy",
+      "focus"
+    ],
+    "durationMs": 150670,
+    "audioUrl": "https://archive.org/download/stYe-5600/V_-_01_-_1.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/)",
+    "attribution": "V. — \"1\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "2",
+    "artist": "V.",
+    "album": "Stye",
+    "genre": "Ambient",
+    "moods": [
+      "calm",
+      "dreamy",
+      "focus"
+    ],
+    "durationMs": 262760,
+    "audioUrl": "https://archive.org/download/stYe-5600/V_-_02_-_2.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1518972559570-7cc1309f3229?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/)",
+    "attribution": "V. — \"2\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "4",
+    "artist": "V.",
+    "album": "Stye",
+    "genre": "Ambient",
+    "moods": [
+      "calm",
+      "dreamy",
+      "focus"
+    ],
+    "durationMs": 285960,
+    "audioUrl": "https://archive.org/download/stYe-5600/V_-_04_-_4.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1507838153414-b4b713384a76?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/)",
+    "attribution": "V. — \"4\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "5",
+    "artist": "V.",
+    "album": "Stye",
+    "genre": "Ambient",
+    "moods": [
+      "calm",
+      "dreamy",
+      "focus"
+    ],
+    "durationMs": 350690,
+    "audioUrl": "https://archive.org/download/stYe-5600/V_-_05_-_5.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/)",
+    "attribution": "V. — \"5\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "6",
+    "artist": "V.",
+    "album": "Stye",
+    "genre": "Ambient",
+    "moods": [
+      "calm",
+      "dreamy",
+      "focus"
+    ],
+    "durationMs": 374070,
+    "audioUrl": "https://archive.org/download/stYe-5600/V_-_06_-_6.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1518972559570-7cc1309f3229?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/)",
+    "attribution": "V. — \"6\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "9",
+    "artist": "V.",
+    "album": "Stye",
+    "genre": "Ambient",
+    "moods": [
+      "calm",
+      "dreamy",
+      "focus"
+    ],
+    "durationMs": 367960,
+    "audioUrl": "https://archive.org/download/stYe-5600/V_-_09_-_9.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1507838153414-b4b713384a76?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/)",
+    "attribution": "V. — \"9\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "10",
+    "artist": "V.",
+    "album": "Stye",
+    "genre": "Ambient",
+    "moods": [
+      "calm",
+      "dreamy",
+      "focus"
+    ],
+    "durationMs": 299540,
+    "audioUrl": "https://archive.org/download/stYe-5600/V_-_10_-_10.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/)",
+    "attribution": "V. — \"10\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "Smile For Me, Sun",
+    "artist": "Adam & Alma",
+    "album": "Back To The Sea",
+    "genre": "Ambient",
+    "moods": [
+      "calm",
+      "dreamy",
+      "focus"
+    ],
+    "durationMs": 347840,
+    "audioUrl": "https://archive.org/download/Back_To_The_Sea-8076/Adam__Alma_-_02_-_Smile_For_Me_Sun.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1518972559570-7cc1309f3229?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/)",
+    "attribution": "Adam & Alma — \"Smile For Me, Sun\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "Memoirs",
+    "artist": "Hard TON",
+    "album": "(none given)",
+    "genre": "Indie Rock",
+    "moods": [
+      "upbeat",
+      "driving",
+      "warm"
+    ],
+    "durationMs": 189870,
+    "audioUrl": "https://archive.org/download/none_given_1998-5528/Hard_TON_-_01_-_Memoirs.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/2.0/de/)",
+    "attribution": "Hard TON — \"Memoirs\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "Like Varnish Cures Like",
+    "artist": "Hard TON",
+    "album": "(none given)",
+    "genre": "Indie Rock",
+    "moods": [
+      "upbeat",
+      "driving",
+      "warm"
+    ],
+    "durationMs": 373900,
+    "audioUrl": "https://archive.org/download/none_given_1998-5528/Hard_TON_-_02_-_Like_Varnish_Cures_Like.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/2.0/de/)",
+    "attribution": "Hard TON — \"Like Varnish Cures Like\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "From End To End",
+    "artist": "Hard TON",
+    "album": "(none given)",
+    "genre": "Indie Rock",
+    "moods": [
+      "upbeat",
+      "driving",
+      "warm"
+    ],
+    "durationMs": 70590,
+    "audioUrl": "https://archive.org/download/none_given_1998-5528/Hard_TON_-_04_-_From_End_To_End.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/2.0/de/)",
+    "attribution": "Hard TON — \"From End To End\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "We Were Waiting For You, But Not Now",
+    "artist": "Hard TON",
+    "album": "(none given)",
+    "genre": "Indie Rock",
+    "moods": [
+      "upbeat",
+      "driving",
+      "warm"
+    ],
+    "durationMs": 323120,
+    "audioUrl": "https://archive.org/download/none_given_1998-5528/Hard_TON_-_05_-_We_Were_Waiting_For_You_But_Not_Now.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/2.0/de/)",
+    "attribution": "Hard TON — \"We Were Waiting For You, But Not Now\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "Unit",
+    "artist": "Hard TON",
+    "album": "(none given)",
+    "genre": "Indie Rock",
+    "moods": [
+      "upbeat",
+      "driving",
+      "warm"
+    ],
+    "durationMs": 309990,
+    "audioUrl": "https://archive.org/download/none_given_1998-5528/Hard_TON_-_06_-_Unit.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/2.0/de/)",
+    "attribution": "Hard TON — \"Unit\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "Holmes Wandered, Searched For Footsteps",
+    "artist": "Hard TON",
+    "album": "(none given)",
+    "genre": "Indie Rock",
+    "moods": [
+      "upbeat",
+      "driving",
+      "warm"
+    ],
+    "durationMs": 373760,
+    "audioUrl": "https://archive.org/download/none_given_1998-5528/Hard_TON_-_08_-_Holmes_Wandered_Searched_For_Footsteps.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/2.0/de/)",
+    "attribution": "Hard TON — \"Holmes Wandered, Searched For Footsteps\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "AnotherТs Bell My Peal",
+    "artist": "Hard TON",
+    "album": "These Stars Are Not Yet In Sight, When The North Passes By",
+    "genre": "Indie Rock",
+    "moods": [
+      "upbeat",
+      "driving",
+      "warm"
+    ],
+    "durationMs": 129570,
+    "audioUrl": "https://archive.org/download/none_given_1998-5528/Hard_TON_-_10_-_Anothers_Bell_My_Peal.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/2.0/de/)",
+    "attribution": "Hard TON — \"AnotherТs Bell My Peal\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "Colour of Time",
+    "artist": "A Foggy Realm",
+    "album": "Twilight",
+    "genre": "Indie Rock",
+    "moods": [
+      "upbeat",
+      "driving",
+      "warm"
+    ],
+    "durationMs": 337550,
+    "audioUrl": "https://archive.org/download/none_given_1782-5517/A_Foggy_Realm_-_01_-_Colour_of_Time.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/2.0/de/)",
+    "attribution": "A Foggy Realm — \"Colour of Time\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "Steel Lave",
+    "artist": "A Foggy Realm",
+    "album": "Twilight",
+    "genre": "Indie Rock",
+    "moods": [
+      "upbeat",
+      "driving",
+      "warm"
+    ],
+    "durationMs": 382790,
+    "audioUrl": "https://archive.org/download/none_given_1782-5517/A_Foggy_Realm_-_02_-_Steel_Lave.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/2.0/de/)",
+    "attribution": "A Foggy Realm — \"Steel Lave\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "Dewey Square",
+    "artist": "Hugo 'Droopy' Contini",
+    "album": "Surpriscording",
+    "genre": "Jazz",
+    "moods": [
+      "smooth",
+      "lounge",
+      "chill"
+    ],
+    "durationMs": 281600,
+    "audioUrl": "https://archive.org/download/Surpriscording-6084/Hugo_Droopy_Contini_-_01_-_Dewey_Square.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1511192336575-5a79af67a629?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-SA (http://creativecommons.org/licenses/by-nc-sa/3.0/)",
+    "attribution": "Hugo 'Droopy' Contini — \"Dewey Square\" via Free Music Archive (CC BY-NC-SA)",
+    "isActive": true
+  },
+  {
+    "title": "Beat Goes On",
+    "artist": "Hugo 'Droopy' Contini",
+    "album": "Surpriscording",
+    "genre": "Jazz",
+    "moods": [
+      "smooth",
+      "lounge",
+      "chill"
+    ],
+    "durationMs": 320490,
+    "audioUrl": "https://archive.org/download/Surpriscording-6084/Hugo_Droopy_Contini_-_02_-_Beat_Goes_On.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1415201364774-f6f0bb35f28f?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-SA (http://creativecommons.org/licenses/by-nc-sa/3.0/)",
+    "attribution": "Hugo 'Droopy' Contini — \"Beat Goes On\" via Free Music Archive (CC BY-NC-SA)",
+    "isActive": true
+  },
+  {
+    "title": "Sandu",
+    "artist": "Hugo 'Droopy' Contini",
+    "album": "Surpriscording",
+    "genre": "Jazz",
+    "moods": [
+      "smooth",
+      "lounge",
+      "chill"
+    ],
+    "durationMs": 234290,
+    "audioUrl": "https://archive.org/download/Surpriscording-6084/Hugo_Droopy_Contini_-_03_-_Sandu.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-SA (http://creativecommons.org/licenses/by-nc-sa/3.0/)",
+    "attribution": "Hugo 'Droopy' Contini — \"Sandu\" via Free Music Archive (CC BY-NC-SA)",
+    "isActive": true
+  },
+  {
+    "title": "Dexterity",
+    "artist": "Hugo 'Droopy' Contini",
+    "album": "Surpriscording",
+    "genre": "Jazz",
+    "moods": [
+      "smooth",
+      "lounge",
+      "chill"
+    ],
+    "durationMs": 246020,
+    "audioUrl": "https://archive.org/download/Surpriscording-6084/Hugo_Droopy_Contini_-_04_-_Dexterity.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1511192336575-5a79af67a629?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-SA (http://creativecommons.org/licenses/by-nc-sa/3.0/)",
+    "attribution": "Hugo 'Droopy' Contini — \"Dexterity\" via Free Music Archive (CC BY-NC-SA)",
+    "isActive": true
+  },
+  {
+    "title": "Captain Hugo",
+    "artist": "Hugo 'Droopy' Contini",
+    "album": "Surpriscording",
+    "genre": "Jazz",
+    "moods": [
+      "smooth",
+      "lounge",
+      "chill"
+    ],
+    "durationMs": 312810,
+    "audioUrl": "https://archive.org/download/Surpriscording-6084/Hugo_Droopy_Contini_-_05_-_Captain_Hugo.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1415201364774-f6f0bb35f28f?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-SA (http://creativecommons.org/licenses/by-nc-sa/3.0/)",
+    "attribution": "Hugo 'Droopy' Contini — \"Captain Hugo\" via Free Music Archive (CC BY-NC-SA)",
+    "isActive": true
+  },
+  {
+    "title": "Sleep.",
+    "artist": "Entertainment for the Braindead",
+    "album": "hypersomnia",
+    "genre": "Jazz",
+    "moods": [
+      "smooth",
+      "lounge",
+      "chill"
+    ],
+    "durationMs": 213950,
+    "audioUrl": "https://archive.org/download/hypersomnia-8331/Entertainment_for_the_Braindead_-_01_-_Sleep.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/)",
+    "attribution": "Entertainment for the Braindead — \"Sleep.\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "Home.",
+    "artist": "Entertainment for the Braindead",
+    "album": "hypersomnia",
+    "genre": "Jazz",
+    "moods": [
+      "smooth",
+      "lounge",
+      "chill"
+    ],
+    "durationMs": 357780,
+    "audioUrl": "https://archive.org/download/hypersomnia-8331/Entertainment_for_the_Braindead_-_02_-_Home.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1511192336575-5a79af67a629?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/)",
+    "attribution": "Entertainment for the Braindead — \"Home.\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "Cocoon.",
+    "artist": "Entertainment for the Braindead",
+    "album": "hypersomnia",
+    "genre": "Jazz",
+    "moods": [
+      "smooth",
+      "lounge",
+      "chill"
+    ],
+    "durationMs": 278290,
+    "audioUrl": "https://archive.org/download/hypersomnia-8331/Entertainment_for_the_Braindead_-_03_-_Cocoon.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1415201364774-f6f0bb35f28f?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/)",
+    "attribution": "Entertainment for the Braindead — \"Cocoon.\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  },
+  {
+    "title": "A Fire.",
+    "artist": "Entertainment for the Braindead",
+    "album": "hypersomnia",
+    "genre": "Jazz",
+    "moods": [
+      "smooth",
+      "lounge",
+      "chill"
+    ],
+    "durationMs": 216360,
+    "audioUrl": "https://archive.org/download/hypersomnia-8331/Entertainment_for_the_Braindead_-_04_-_A_Fire.mp3",
+    "coverUrl": "https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&w=600&q=80",
+    "source": "FMA",
+    "licence": "CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/)",
+    "attribution": "Entertainment for the Braindead — \"A Fire.\" via Free Music Archive (CC BY-NC-ND)",
+    "isActive": true
+  }
+]
