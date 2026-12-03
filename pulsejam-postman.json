@@ -1,0 +1,92 @@
+{
+  "info": {
+    "name": "PulseJam API v1 (PS06)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "REST API collection for PulseJam collaborative music listening platform"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:5001/api/v1" },
+    { "key": "token", "value": "" },
+    { "key": "roomCode", "value": "PULSE1" }
+  ],
+  "item": [
+    {
+      "name": "Auth - Register",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/auth/register",
+        "body": { "mode": "raw", "raw": "{\"name\":\"Ishaan\",\"email\":\"ishaan@demo.com\",\"password\":\"Demo@123\"}" }
+      }
+    },
+    {
+      "name": "Auth - Login",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/auth/login",
+        "body": { "mode": "raw", "raw": "{\"email\":\"ishaan@demo.com\",\"password\":\"Demo@123\"}" }
+      }
+    },
+    {
+      "name": "Rooms - Public Directory",
+      "request": { "method": "GET", "url": "{{baseUrl}}/rooms/public" }
+    },
+    {
+      "name": "Rooms - Create",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{token}}" }
+        ],
+        "url": "{{baseUrl}}/rooms",
+        "body": { "mode": "raw", "raw": "{\"name\":\"Late Night Lo-fi\",\"visibility\":\"PRIVATE\"}" }
+      }
+    },
+    {
+      "name": "Rooms - Snapshot",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{baseUrl}}/rooms/{{roomCode}}"
+      }
+    },
+    {
+      "name": "Rooms - Update Settings (Host)",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{token}}" }
+        ],
+        "url": "{{baseUrl}}/rooms/{{roomCode}}/settings",
+        "body": { "mode": "raw", "raw": "{\"whoCanAdd\":\"ALL\",\"skipThresholdPct\":60}" }
+      }
+    },
+    {
+      "name": "Tracks - Search Library",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{baseUrl}}/tracks?search=&genre=Lo-fi&mood="
+      }
+    },
+    {
+      "name": "Rooms - History",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{baseUrl}}/rooms/{{roomCode}}/history"
+      }
+    },
+    {
+      "name": "Users - My Stats",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{baseUrl}}/users/me/stats"
+      }
+    }
+  ]
+}
