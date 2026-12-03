@@ -1,11 +1,13 @@
-# PulseJam — Collaborative Listening Rooms in Sync
+# PulseJam
+
+**Collaborative listening rooms with shared playback, queue participation, and real-time room interaction.**
 
 <p align="center">
   <strong>Listen together. Stay in sync. Make the room yours.</strong>
 </p>
 
 <p align="center">
-  A full-stack collaborative music listening platform built for <strong>Problem Statement 06: Spotify Jam — Listen Together in Sync</strong>.
+  A full-stack project for **Problem Statement 06 — Spotify Jam: Listen Together in Sync**. PulseJam lets people join a room, share a queue, and coordinate playback through a server-managed room state.
 </p>
 
 <p align="center">
@@ -21,11 +23,11 @@
 
 ## Overview
 
-PulseJam turns music listening into a shared, real-time room experience. A host creates a public or private room, invites friends with a six-character room code or link, and everyone listens to a common queue. Members can suggest tracks, vote, chat, react, and participate according to their room role.
+PulseJam is a room-based listening application. A room owner creates a public or private session; participants join using a room code or invitation link. The room has a shared playback state and queue, while chat, votes, and reactions provide the social layer.
 
-The platform is designed around **server-authoritative playback state**. Clients estimate the server clock offset and continuously correct playback drift so that listeners converge on the same playback position.
+The key engineering problem is not simply playing the same audio file in multiple browsers. Each browser has its own clock, network delay, buffering behavior, and media element. PulseJam addresses this by treating the backend's playback state as the coordination reference and having clients estimate timing and reconcile local playback.
 
-> **Project scope:** PulseJam uses a catalog of Creative Commons tracks and license-aware streaming. Refer to [`MUSIC.md`](./MUSIC.md) for track sources and license details, and [`SPEC.md`](./SPEC.md) for schemas, formulas, and REST/Socket.io contracts.
+**Scope and source of truth:** the feature descriptions below reflect the project documentation and implementation summary currently available. `SPEC.md` is the contract reference for API payloads, events, schemas, and synchronization formulas; `MUSIC.md` is the source for track attribution and licensing. This README does not claim an independent production-readiness audit.
 
 ## Contents
 
@@ -123,7 +125,16 @@ flowchart LR
 
 ## Architecture
 
-PulseJam is organized as a React client and an Express/Socket.io server, with MongoDB accessed through Mongoose.
+PulseJam uses a **client–server architecture with a real-time coordination channel**:
+
+- **React client** renders the room experience and owns local audio playback.
+- **Express REST API** handles request/response operations such as authentication, room discovery, and catalog access.
+- **Socket.io** carries room presence and live playback/social events.
+- **Room and playback services** coordinate room-scoped operations and maintain the authoritative playback state.
+- **MongoDB via Mongoose** persists application entities and room-related records.
+- **Audio delivery** is handled through signed stream access and HTTP Range requests, as documented by the project.
+
+The REST and Socket.io channels serve different purposes: REST is suited to fetching or mutating resources through discrete requests; Socket.io keeps connected room participants informed of changes as they happen.
 
 ```mermaid
 flowchart LR
@@ -162,7 +173,9 @@ flowchart LR
     STREAM --> DB
 ```
 
-### Main responsibilities
+### System boundaries and responsibilities
+
+The diagram is a logical architecture view. It shows the boundaries and communication paths, not a deployment topology with independently scaled microservices.
 
 | Component | Responsibility |
 |---|---|
@@ -178,7 +191,42 @@ flowchart LR
 | `server/services/stream.service.js` | Signed stream URLs and audio Range handling |
 | Mongoose / MongoDB | Persistence for users, tracks, rooms, room history, and messages |
 
-> This diagram is a conceptual map of the components described in the project summary. For detailed schemas and event contracts, consult [`SPEC.md`](./SPEC.md).
+### Playback command and state propagation
+
+This sequence illustrates the intended collaboration path when an authorized room participant requests a playback action. The exact event names and payloads are defined in `SPEC.md`.
+
+```mermaid
+sequenceDiagram
+    autonumber
+    participant U as Host / DJ client
+    participant S as Express + Socket.io server
+    participant R as Room / Playback services
+    participant D as MongoDB
+    participant L as Other room clients
+
+    U->>S: Playback command
+    S->>R: Validate room membership and role
+    R->>R: Serialize room operation
+    R->>D: Persist relevant state
+    D-->>R: Persistence result
+    R-->>S: Updated versioned playback state
+    S-->>U: Acknowledge / state update
+    S-->>L: Broadcast room playback update
+    L->>L: Estimate expected position
+    L->>L: Reconcile local audio playback
+```
+
+### Architectural decisions
+
+| Decision | Reasoning | Trade-off |
+|---|---|---|
+| REST + Socket.io | Separates resource operations from live room updates | Two communication paths require consistent authentication and error handling |
+| Server-authoritative playback | Avoids each participant independently deciding the room's playback timeline | Clients still experience local buffering and device-dependent audio timing |
+| Room-scoped coordination | Allows role checks and ordering of actions within a room | A room lock can limit throughput for operations targeting the same room |
+| MongoDB + Mongoose | Persists application records using the project's document model | Correct indexes, validation, and lifecycle management remain important |
+| Browser-native audio playback | Uses standard media capabilities available in the browser | Autoplay policy, cross-origin behavior, and buffering vary by browser/provider |
+
+> **Reading the diagram:** the service boxes are modules inside the Express/Socket.io server, not separate services. The diagram is based on the documented project layout; verify filenames and dependencies against the repository before using it as an implementation-level map. For exact schemas and event contracts, consult [`SPEC.md`](./SPEC.md).
 
 ## Synchronized Playback
 
@@ -304,10 +352,10 @@ For Windows 10/11, follow [`WINDOWS_SETUP.md`](./WINDOWS_SETUP.md) for PowerShel
 
 ```bash
 git clone <REPOSITORY_URL>
-cd jam-app
+cd <REPOSITORY_DIRECTORY>
 ```
 
-Replace `<REPOSITORY_URL>` with the repository URL.
+Replace the placeholders with the actual repository URL and directory name.
 
 ### 2. Install dependencies
 
@@ -362,7 +410,7 @@ Configure `server/.env` using `server/.env.example` as the source of truth.
 | `STREAM_SECRET` | Secret used for signing expiring audio stream URLs |
 | `CLIENT_URL` | Client origin, commonly `http://localhost:5173` |
 | `CLOUDINARY_URL` | Optional Cloudinary configuration for persistent uploaded audio |
-| `JAMENDO_CLIENT_ID` | Optional Jamendo integration credential |
+| `JAMENDO_CLIENT_ID` | Optional Jamendo integration credential, if the integration is enabled |
 | `STREAM_URL_TTL_SEC` | Optional signed stream URL lifetime; described default is `3600` |
 
 Example shape (replace placeholders; do not commit real credentials):
@@ -422,7 +470,7 @@ These are development/demo credentials. Do not use them in a public deployment; 
 
 ## Testing, Linting, and Build
 
-Run the project checks:
+Run the project checks from a terminal. These commands are listed as project scripts; confirm the scripts in each package's `package.json` if a command is unavailable.
 
 ```bash
 npm test --prefix server
@@ -493,13 +541,17 @@ The deployment approach described by the project separates the backend and front
 - [ ] Confirm track attribution and license conditions are met.
 - [ ] Review logs and rate limits for the production environment.
 
-## Known Limitations and Verification Notes
+## Limitations and Verification
 
-- External Creative Commons audio hosted on `archive.org` may restrict cross-origin frequency data for Web Audio `AnalyserNode`. The project describes a fallback visualization when frequency data is unavailable.
-- Audio uploaded to local `server/uploads/` storage may not persist across restarts on ephemeral hosting. Cloudinary configuration is described as the persistence option.
-- The stated sub-150 ms synchronization target requires measurement on the target network with real devices; browser scheduling, buffering, and network conditions affect results.
-- The README feature descriptions are based on the supplied project summary. Validate them against the current source, `SPEC.md`, and `MUSIC.md` before treating them as release evidence.
-- Track catalog licensing should be checked track-by-track against the referenced source and license terms.
+These are operational considerations to test before a public release:
+
+- **Synchronization is environment-dependent.** A stated sub-150 ms target is a goal, not a guarantee. Measure drift on multiple devices, browsers, and network conditions.
+- **Audio CORS can affect visualization.** Some external audio sources may prevent Web Audio frequency analysis; verify the fallback behavior for each source.
+- **Ephemeral storage can lose uploads.** If the host filesystem is ephemeral, local uploaded audio may disappear on restart or redeploy. Confirm persistent storage or Cloudinary configuration for the chosen deployment.
+- **License compliance is track-specific.** Verify source, attribution, and applicable license terms for every catalog item.
+- **Feature and command verification is repository-dependent.** Confirm implementation, package scripts, env-variable names, and current docs in the checked-out repository before presenting this README as release documentation.
+
+A useful release validation pass should include: role/permission tests, room join/leave and reconnect tests, queue ordering tests, stream URL expiry and Range-request tests, multi-client synchronization measurements, and a deployed-client-to-server Socket.io check.
 
 ## Project Documentation
 
@@ -515,3 +567,7 @@ The deployment approach described by the project separates the backend and front
 <p align="center">
   <strong>PulseJam — One room. One queue. One shared beat.</strong>
 </p>
+
+---
+
+*Documentation should evolve with the code. Keep the architecture diagram, environment variables, setup commands, and API summaries aligned with the implementation and `SPEC.md` whenever the project changes.*
