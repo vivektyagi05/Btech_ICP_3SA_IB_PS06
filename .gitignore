@@ -6,5 +6,11 @@
 !.env.example
 
 dist/
+build/
 coverage/
+
+uploads/
+
 *.log
+.DS_Store
+Thumbs.db

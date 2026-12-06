@@ -1,0 +1,53 @@
+# MUSIC.md — Licensed Audio Catalog & Attributions
+
+All seeded tracks in **PulseJam** are sourced from the **Free Music Archive (FMA)** collection hosted on the Internet Archive (`archive.org`) under verified Creative Commons licences. Zero Spotify, YouTube, or unlicensed copyrighted audio is used.
+
+Total seeded tracks: **45** across 5 genres (`Lo-fi`, `Electronic`, `Ambient`, `Indie Rock`, `Jazz`).
+
+| # | Title | Artist | Genre | Duration | Source | Licence | Audio URL |
+|---:|---|---|---|---:|---|---|---|
+| 1 | Non-Sequitr | Texture | Lo-fi | 4:11 | FMA | CC BY-NC-SA (http://creativecommons.org/licenses/by-nc-sa/2.5/scotland/) | https://archive.org/download/Synaesthesia-7900/Texture_-_01_-_Non-Sequitr.mp3 |
+| 2 | Silver Age (ft. Kid Ritalin) | Texture | Lo-fi | 4:50 | FMA | CC BY-NC-SA (http://creativecommons.org/licenses/by-nc-sa/2.5/scotland/) | https://archive.org/download/Synaesthesia-7900/Texture_-_02_-_Silver_Age_ft_Kid_Ritalin.mp3 |
+| 3 | Echo Boomers (Generation Why) | Texture | Lo-fi | 3:58 | FMA | CC BY-NC-SA (http://creativecommons.org/licenses/by-nc-sa/2.5/scotland/) | https://archive.org/download/Synaesthesia-7900/Texture_-_03_-_Echo_Boomers_Generation_Why.mp3 |
+| 4 | The Dawn View | Texture | Lo-fi | 5:29 | FMA | CC BY-NC-SA (http://creativecommons.org/licenses/by-nc-sa/2.5/scotland/) | https://archive.org/download/Synaesthesia-7900/Texture_-_04_-_The_Dawn_View.mp3 |
+| 5 | Out of the Grey | Hot & Cold | Lo-fi | 2:42 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/) | https://archive.org/download/Border_Area-11914/Hot__Cold_-_01_-_Out_of_the_Grey.mp3 |
+| 6 | Over | Breez Evahflowin | Lo-fi | 4:12 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/us/) | https://archive.org/download/Breez_Deez_Treez-3237/Breez_Evahflowin_-_01_-_Over.mp3 |
+| 7 | Define Grit | Tardiss | Lo-fi | 5:39 | FMA | CC BY-NC-SA (http://creativecommons.org/licenses/by-nc-sa/3.0/us/) | https://archive.org/download/Blue_1590-14614/Tardiss_-_02_-_Define_Grit.mp3 |
+| 8 | The Intermission | Tardiss | Lo-fi | 3:27 | FMA | CC BY-NC-SA (http://creativecommons.org/licenses/by-nc-sa/3.0/us/) | https://archive.org/download/Blue_1590-14614/Tardiss_-_03_-_The_Intermission.mp3 |
+| 9 | Intro | Fiendish Fib | Lo-fi | 1:01 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/) | https://archive.org/download/Telecom_Classic-8151/Fiendish_Fib_-_01_-_Intro.mp3 |
+| 10 | Believe In Me (Reprise) | netBloc Artists,Shorthand Phonetics | Electronic | 4:08 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/) | https://archive.org/download/netBloc_Vol_32_Make_Way_For_What_Lies_Ahead-8973/13adluck__uh-oh_-_01_-_Believe_In_Me_Reprise.mp3 |
+| 11 | Electricity Part 2 | netBloc Artists,Shorthand Phonetics | Electronic | 2:12 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/) | https://archive.org/download/netBloc_Vol_32_Make_Way_For_What_Lies_Ahead-8973/AEED_-_03_-_Electricity_Part_2.mp3 |
+| 12 | Insipid | netBloc Artists,Shorthand Phonetics | Electronic | 5:13 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/) | https://archive.org/download/netBloc_Vol_32_Make_Way_For_What_Lies_Ahead-8973/AXMusique_-_12_-_Insipid.mp3 |
+| 13 | So Old Again | netBloc Artists,Shorthand Phonetics | Electronic | 3:57 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/) | https://archive.org/download/netBloc_Vol_32_Make_Way_For_What_Lies_Ahead-8973/Big_Blood_-_06_-_So_Old_Again.mp3 |
+| 14 | Come Look For Me | netBloc Artists,Shorthand Phonetics | Electronic | 3:11 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/) | https://archive.org/download/netBloc_Vol_32_Make_Way_For_What_Lies_Ahead-8973/Cavanaugh_-_08_-_Come_Look_For_Me.mp3 |
+| 15 | A Purpose to My Sins | netBloc Artists,Shorthand Phonetics | Electronic | 4:54 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/) | https://archive.org/download/netBloc_Vol_32_Make_Way_For_What_Lies_Ahead-8973/Danish_Daycare_-_10_-_A_Purpose_to_My_Sins.mp3 |
+| 16 | Burn The World | netBloc Artists,Shorthand Phonetics | Electronic | 2:33 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/) | https://archive.org/download/netBloc_Vol_32_Make_Way_For_What_Lies_Ahead-8973/Grand_Mal_-_07_-_Burn_The_World.mp3 |
+| 17 | Every Single Word You've Ever Said (Featuring Mark Ingraham) | netBloc Artists,Shorthand Phonetics | Electronic | 5:08 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/) | https://archive.org/download/netBloc_Vol_32_Make_Way_For_What_Lies_Ahead-8973/Just_Plain_Ant_-_02_-_Every_Single_Word_Youve_Ever_Said_Featuring_Mark_Ingraham.mp3 |
+| 18 | Hands In | netBloc Artists,Shorthand Phonetics | Electronic | 2:33 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/) | https://archive.org/download/netBloc_Vol_32_Make_Way_For_What_Lies_Ahead-8973/KASHKA_-_05_-_Hands_In.mp3 |
+| 19 | The Butcher's Block | Harris Newman | Ambient | 5:09 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/us/) | https://archive.org/download/Accidents_With_Nature_and_Each_Other-4466/Harris_Newman_-_01_-_The_Butchers_Block.mp3 |
+| 20 | 1 | V. | Ambient | 2:31 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/) | https://archive.org/download/stYe-5600/V_-_01_-_1.mp3 |
+| 21 | 2 | V. | Ambient | 4:23 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/) | https://archive.org/download/stYe-5600/V_-_02_-_2.mp3 |
+| 22 | 4 | V. | Ambient | 4:46 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/) | https://archive.org/download/stYe-5600/V_-_04_-_4.mp3 |
+| 23 | 5 | V. | Ambient | 5:51 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/) | https://archive.org/download/stYe-5600/V_-_05_-_5.mp3 |
+| 24 | 6 | V. | Ambient | 6:14 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/) | https://archive.org/download/stYe-5600/V_-_06_-_6.mp3 |
+| 25 | 9 | V. | Ambient | 6:08 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/) | https://archive.org/download/stYe-5600/V_-_09_-_9.mp3 |
+| 26 | 10 | V. | Ambient | 5:00 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/) | https://archive.org/download/stYe-5600/V_-_10_-_10.mp3 |
+| 27 | Smile For Me, Sun | Adam & Alma | Ambient | 5:48 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/) | https://archive.org/download/Back_To_The_Sea-8076/Adam__Alma_-_02_-_Smile_For_Me_Sun.mp3 |
+| 28 | Memoirs | Hard TON | Indie Rock | 3:10 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/2.0/de/) | https://archive.org/download/none_given_1998-5528/Hard_TON_-_01_-_Memoirs.mp3 |
+| 29 | Like Varnish Cures Like | Hard TON | Indie Rock | 6:14 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/2.0/de/) | https://archive.org/download/none_given_1998-5528/Hard_TON_-_02_-_Like_Varnish_Cures_Like.mp3 |
+| 30 | From End To End | Hard TON | Indie Rock | 1:11 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/2.0/de/) | https://archive.org/download/none_given_1998-5528/Hard_TON_-_04_-_From_End_To_End.mp3 |
+| 31 | We Were Waiting For You, But Not Now | Hard TON | Indie Rock | 5:23 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/2.0/de/) | https://archive.org/download/none_given_1998-5528/Hard_TON_-_05_-_We_Were_Waiting_For_You_But_Not_Now.mp3 |
+| 32 | Unit | Hard TON | Indie Rock | 5:10 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/2.0/de/) | https://archive.org/download/none_given_1998-5528/Hard_TON_-_06_-_Unit.mp3 |
+| 33 | Holmes Wandered, Searched For Footsteps | Hard TON | Indie Rock | 6:14 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/2.0/de/) | https://archive.org/download/none_given_1998-5528/Hard_TON_-_08_-_Holmes_Wandered_Searched_For_Footsteps.mp3 |
+| 34 | AnotherТs Bell My Peal | Hard TON | Indie Rock | 2:10 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/2.0/de/) | https://archive.org/download/none_given_1998-5528/Hard_TON_-_10_-_Anothers_Bell_My_Peal.mp3 |
+| 35 | Colour of Time | A Foggy Realm | Indie Rock | 5:38 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/2.0/de/) | https://archive.org/download/none_given_1782-5517/A_Foggy_Realm_-_01_-_Colour_of_Time.mp3 |
+| 36 | Steel Lave | A Foggy Realm | Indie Rock | 6:23 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/2.0/de/) | https://archive.org/download/none_given_1782-5517/A_Foggy_Realm_-_02_-_Steel_Lave.mp3 |
+| 37 | Dewey Square | Hugo 'Droopy' Contini | Jazz | 4:42 | FMA | CC BY-NC-SA (http://creativecommons.org/licenses/by-nc-sa/3.0/) | https://archive.org/download/Surpriscording-6084/Hugo_Droopy_Contini_-_01_-_Dewey_Square.mp3 |
+| 38 | Beat Goes On | Hugo 'Droopy' Contini | Jazz | 5:20 | FMA | CC BY-NC-SA (http://creativecommons.org/licenses/by-nc-sa/3.0/) | https://archive.org/download/Surpriscording-6084/Hugo_Droopy_Contini_-_02_-_Beat_Goes_On.mp3 |
+| 39 | Sandu | Hugo 'Droopy' Contini | Jazz | 3:54 | FMA | CC BY-NC-SA (http://creativecommons.org/licenses/by-nc-sa/3.0/) | https://archive.org/download/Surpriscording-6084/Hugo_Droopy_Contini_-_03_-_Sandu.mp3 |
+| 40 | Dexterity | Hugo 'Droopy' Contini | Jazz | 4:06 | FMA | CC BY-NC-SA (http://creativecommons.org/licenses/by-nc-sa/3.0/) | https://archive.org/download/Surpriscording-6084/Hugo_Droopy_Contini_-_04_-_Dexterity.mp3 |
+| 41 | Captain Hugo | Hugo 'Droopy' Contini | Jazz | 5:13 | FMA | CC BY-NC-SA (http://creativecommons.org/licenses/by-nc-sa/3.0/) | https://archive.org/download/Surpriscording-6084/Hugo_Droopy_Contini_-_05_-_Captain_Hugo.mp3 |
+| 42 | Sleep. | Entertainment for the Braindead | Jazz | 3:34 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/) | https://archive.org/download/hypersomnia-8331/Entertainment_for_the_Braindead_-_01_-_Sleep.mp3 |
+| 43 | Home. | Entertainment for the Braindead | Jazz | 5:58 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/) | https://archive.org/download/hypersomnia-8331/Entertainment_for_the_Braindead_-_02_-_Home.mp3 |
+| 44 | Cocoon. | Entertainment for the Braindead | Jazz | 4:38 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/) | https://archive.org/download/hypersomnia-8331/Entertainment_for_the_Braindead_-_03_-_Cocoon.mp3 |
+| 45 | A Fire. | Entertainment for the Braindead | Jazz | 3:36 | FMA | CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/) | https://archive.org/download/hypersomnia-8331/Entertainment_for_the_Braindead_-_04_-_A_Fire.mp3 |
